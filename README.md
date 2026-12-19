@@ -1,4 +1,4 @@
-# RGR - console graphics demo
+# Console graphics demo (RGR)
 
 Computing assignment (расчётно-графическая работа): drawing a picture in the
 Windows console by painting character cells with background colours.
