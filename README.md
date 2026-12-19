@@ -1,21 +1,27 @@
-# Console graphics demo (RGR)
+# Графика в консоли Windows — РГР
 
-Computing assignment (расчётно-графическая работа): drawing a picture in the
-Windows console by painting character cells with background colours.
+Расчётно-графическая работа: вывод изображения в консоли Windows заливкой
+символьных ячеек цветом фона.
 
-## How it works
+## Как это работает
 
-The image is stored as a 25x44 matrix of colour codes. `picture()` walks the
-matrix, sets the console text attributes for each cell with `SetConsoleTextAttribute`
-and prints a space, so every cell becomes a coloured pixel. A second screen
-shows an animated variant built from the same technique.
+Картинка хранится матрицей 25×44 из кодов цвета. Функция `picture()` обходит
+матрицу, выставляет атрибуты текста через `SetConsoleTextAttribute` и печатает
+пробел — каждая ячейка становится цветным пикселем. Второй экран показывает
+анимированный вариант, построенный тем же приёмом.
 
-## Build
+## Требования
 
-Open `ConsoleApplication1.sln` in Visual Studio and build for x64. Windows only:
-the code uses `windows.h` and `conio.h`.
+- Windows
+- Visual Studio с набором C++ (Desktop development with C++)
 
-## Note
+Код использует `windows.h` и `conio.h`, поэтому вне Windows не собирается.
 
-The console font has to be a raster font for the square cells to line up;
-the output also depends on the terminal width (44 columns).
+## Как собрать
+
+Открыть `ConsoleApplication1.sln` в Visual Studio и собрать под x64.
+
+## Примечания
+
+Для ровных квадратных ячеек шрифт консоли должен быть растровым. Ширина
+вывода рассчитана на 44 колонки — на узком терминале картинка поедет.
